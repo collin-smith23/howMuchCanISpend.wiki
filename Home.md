@@ -1,4 +1,4 @@
-# Welcome to the howMuchCanISpend wiki!
+# Welcome to the How Much Can I Spend wiki!
 
 ## [MVP List](https://github.com/collin-smith23/howMuchCanISpend/wiki/MVP-List)
 
