@@ -17,3 +17,9 @@
   Image of Database Schema
 
 -----------------------------------------------------------------------------------------
+
+## [API DOCS](https://github.com/collin-smith23/howMuchCanISpend/wiki/API-Docs)
+
+  API Documentation
+
+-----------------------------------------------------------------------------------------
