@@ -1,1 +1,1 @@
-![How Much Can I Spend (2)](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/1c787c01-91a8-4050-ba98-4b79b6c3b50b)
+![How Much Can I Spend (3)](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/6c78df96-fca7-4816-a5ac-cdbc136fc618)
