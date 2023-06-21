@@ -761,8 +761,8 @@ Gets all Members for an Event
   * Body:
 
     ```json
-    members: {
-     [
+    {
+     "members":[
       {
         "id": 1,
         "role": "owner",
