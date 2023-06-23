@@ -23,3 +23,9 @@
   API Documentation
 
 -----------------------------------------------------------------------------------------
+
+## [Wire Frames](https://github.com/collin-smith23/howMuchCanISpend/wiki/Wire-Frames)
+
+  Wire Frame template designs for application
+
+-----------------------------------------------------------------------------------------
