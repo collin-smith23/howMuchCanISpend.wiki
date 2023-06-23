@@ -1,11 +1,35 @@
-![homepage](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/43d594f2-ccf9-4b10-8aee-401b17e0358e)
-![signup](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/9316166d-fee4-4083-9d31-17b229001704)
-![login](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/c30395f8-8eb9-46e0-b4ce-bdd895836370)
-![event_details](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/8fa863ff-845c-4ffc-bf45-53a37c670597)
-![events](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/14a63402-abe3-4cef-9195-22f9116e57a6)
-![members1](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/49262752-5454-4d95-a4d7-fd5769026f73)
-![members2](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/efb3f426-3e53-4d3a-a058-5fdfed032121)
-![task1](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/ad7917a2-766a-4f26-8118-1ace1c676fae)
-![task2](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/04e9b3fa-7286-4ade-b374-30afadca911a)
-![finances](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/96980844-7e13-4d05-b32a-b0ac6c0bc1f3)
+ # Wire Frames
+   The color scheme displayed in these documentations are not representative of the color scheme that will be used during production.
+
+### Homepage
+![home](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/2c60e0be-79ae-466b-84cf-4a93bc8756ee)
+
+## Signup Modal
+![signup](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/2a1eb37d-1b16-4557-8dba-2fe943c19640)
+
+## Login Modal
+![login](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/b32aedb3-55f8-4ab8-8c94-59af7e1eec6e)
+
+## Event Details
+![event_details](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/aa2ce98c-fa3a-49bc-be0b-0fc76982d420)
+
+## Members (as a member)
+![members1](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/dde3cf62-459c-41f7-9815-d89266631ca6)
+
+## Members (as an event owner)
+![members2](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/ebc30f4b-5e6a-4705-aecc-81147ded49ea)
+
+## Create an Event
+![events](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/b9e14c48-d931-4578-b4f2-f3107315c59c)
+
+## Create a new Task (for an event)
+![task](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/39c626f3-67d1-4d1a-b8a5-4138fea7c940)
+
+## Create a new Task (non-event)
+![task2](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/52309315-c256-477d-ba71-a5d0b5f27bcb)
+
+## Create a Financial Record
+![finances](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/412a7ce1-9303-4d5d-a039-7f5dc374bf69)
+
+
 
