@@ -1,0 +1,11 @@
+![homepage](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/43d594f2-ccf9-4b10-8aee-401b17e0358e)
+![signup](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/9316166d-fee4-4083-9d31-17b229001704)
+![login](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/c30395f8-8eb9-46e0-b4ce-bdd895836370)
+![event_details](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/8fa863ff-845c-4ffc-bf45-53a37c670597)
+![events](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/14a63402-abe3-4cef-9195-22f9116e57a6)
+![members1](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/49262752-5454-4d95-a4d7-fd5769026f73)
+![members2](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/efb3f426-3e53-4d3a-a058-5fdfed032121)
+![task1](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/ad7917a2-766a-4f26-8118-1ace1c676fae)
+![task2](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/04e9b3fa-7286-4ade-b374-30afadca911a)
+![finances](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/96980844-7e13-4d05-b32a-b0ac6c0bc1f3)
+
