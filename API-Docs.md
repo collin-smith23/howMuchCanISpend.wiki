@@ -492,13 +492,46 @@ Deletes an Event.
 
 ## Task
 
-### Get All Task
+### Get All assigned Task
 
-Returns all Tasks for a user
+Returns all Tasks assigned to a user
 
 * Request
   * Method: GET
-  * URL: /api/session/task
+  * URL: /api/session/task/assigned
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    { 
+     "tasks": [
+      {
+        "id": 1,
+        "task_name": "Pickup Groceries",
+        "details": "Need milk and eggs from store",
+        "owner_id": 1,
+        "assigned_to": 2,
+        "event_id": 1,
+        "created_at": "2021-11-19 20:39:36",
+        "updated_at": "2021-11-19 20:39:36"
+      }
+     ]
+    }
+    
+    ```
+
+### Get All created Task
+
+Returns all Tasks created by a user
+
+* Request
+  * Method: GET
+  * URL: /api/session/task/assigned
   * Body: none
 
 * Successful Response
