@@ -2,10 +2,18 @@
    The color scheme displayed in these documentations are not representative of the color scheme that will be used during production.
 
 ### Homepage
-![home](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/2c60e0be-79ae-466b-84cf-4a93bc8756ee)
+![Screenshot 2023-08-21 222520](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/d51215d5-9f02-4039-81f0-63ddad2f255a)
 
-## Signup Modal
+### Homepage Logged In Wireframe
+![home](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/2c60e0be-79ae-466b-84cf-4a93bc8756ee)
+### Homepage Logged In Webpage
+![logged-in-home](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/32f6fecb-e969-4010-a2cd-900cceaa5163)
+
+## Signup Modal Wireframe
 ![signup](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/2a1eb37d-1b16-4557-8dba-2fe943c19640)
+## Signup Modal Webpage
+![signup](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/c4519f54-a240-40a2-afed-ac1b44bb8a51)
+
 
 ## Login Modal
 ![login](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/b32aedb3-55f8-4ab8-8c94-59af7e1eec6e)
