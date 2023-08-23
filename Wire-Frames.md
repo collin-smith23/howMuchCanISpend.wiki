@@ -15,8 +15,11 @@
 ![signup](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/c4519f54-a240-40a2-afed-ac1b44bb8a51)
 
 
-## Login Modal
+## Login Modal Wireframe
 ![login](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/b32aedb3-55f8-4ab8-8c94-59af7e1eec6e)
+
+## Login Modal Webpage
+![login](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/09477c1e-6bd0-4ce7-b3bb-40e385017b80)
 
 ## Event Details
 ![event_details](https://github.com/collin-smith23/howMuchCanISpend/assets/104410254/aa2ce98c-fa3a-49bc-be0b-0fc76982d420)
